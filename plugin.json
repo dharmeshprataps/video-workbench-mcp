@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-workbench",
+  "version": "0.1.0",
+  "description": "Edit video with FFmpeg, generate local Whisper captions, and inspect timestamped frames through MCP.",
+  "keywords": ["video", "ffmpeg", "whisper", "captions", "frames"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Video Workbench",
+        "shortDescription": "Edit video and get captions",
+        "longDescription": "Trim, resize, mute, and change video speed; extract audio or embedded subtitles; generate timestamped Whisper transcripts, SRT, and VTT; and return frames for visual inspection. Runs FFmpeg and Whisper on a connected media host.",
+        "category": "Productivity",
+        "capabilities": [],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": "Inspect this video, transcribe its speech, and show frames from the important moments."
+      }
+    }
+  }
+}

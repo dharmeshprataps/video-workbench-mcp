@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "video-workbench": {
+      "type": "stdio",
+      "command": "${PLUGIN_ROOT}/.venv/bin/python",
+      "args": ["-m", "video_workbench.server", "--transport", "stdio"],
+      "cwd": "${PLUGIN_ROOT}"
+    }
+  }
+}
